@@ -1,5 +1,7 @@
 # GeoAI Toolbox
 
+[![Python checks](https://github.com/sadeghnejad1/GeoAI-Toolbox/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/sadeghnejad1/GeoAI-Toolbox/actions/workflows/ci.yml) [![Releases](https://img.shields.io/github/v/release/sadeghnejad1/GeoAI-Toolbox)](https://github.com/sadeghnejad1/GeoAI-Toolbox/releases)
+
 Small, transparent utilities for geospatial data validation and distance calculation.
 
 | Function | Purpose |
@@ -8,6 +10,11 @@ Small, transparent utilities for geospatial data validation and distance calcula
 | `distance_km` | Haversine distance in kilometers |
 | `ring_bounds` | Validate basic polygon ring closure, degeneracy and bounds |
 | `summarize` | Summarize supported GeoJSON features |
+
+## Example output
+
+![Actual demonstration output from the bundled synthetic sample](docs/demo.svg)
+
 
 ## Example
 
